@@ -9,7 +9,7 @@
   },
   "devDependencies": {
     "@nuxtjs/dotenv": "^1.4.1",
-    "nuxt": "^3.19.0"
+    "nuxt": "^4.7.1"
   },
   "dependencies": {
     "axios": "^1.15.0",
@@ -17,6 +17,10 @@
     "bootstrap-icons": "^1.10.3",
     "dotenv": "^16.0.3",
     "openai": "^4.27.0"
+  },
+  "overrides": {
+    "tar": "^8.2.0",
+    "minimatch": "^11.0.22"
   },
   "allowScripts": {
     "esbuild@0.28.2": true
